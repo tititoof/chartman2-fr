@@ -6,3 +6,4 @@
 - Cookie-control consent cookies are `Secure` outside development: over plain HTTP the consent is never kept, so the reload check only runs on https (staging).
 - Stopping the preview: `pkill -f "[n]ode .output/server/index.mjs"` (a bare pattern kills the calling `sh -c` too).
 - `@playwright/test` and lab-iac `var.playwright_image` must be bumped together.
+- CI E2E and DAST each poll staging up to 15 min for `appVersion:"<sha7>"`. Staging = host mystra (192.168.1.208, Coolify "staging-homelab" on baine). If mystra is down, a develop build takes ~52 min instead of ~20 and both stages end "code 3, non bloquant". After mystra restarts, Coolify still says "Server is not functional": run `validateConnection()` on Server 1 in Coolify tinker, then redeploy app `sc80o4s8s4ww404wwck8g4wc`.
