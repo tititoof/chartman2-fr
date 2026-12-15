@@ -1,5 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "prConcurrentLimit": 1,
-  "rebaseWhen": "behind-base-branch"
+  "rebaseWhen": "behind-base-branch",
+  "packageRules": [
+    { "matchUpdateTypes": ["minor", "patch"], "automerge": true },
+    { "matchPackageNames": ["playwright", "playwright-core", "@playwright/test", "oxc-parser", "oxc-transform"], "automerge": false },
+    { "matchUpdateTypes": ["major"], "automerge": false }
+  ]
 }
