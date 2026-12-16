@@ -18,5 +18,5 @@ overrides:
   # « Illegal instruction » dans nuxt prepare (exit 132) sur les agents Jenkins
   # sans AVX2 (même cause que rollup ci-dessus). 0.154 tourne partout ; à relever
   # quand 0.160+ ne plante plus.
-  "oxc-parser": 0.154.0
+  "oxc-parser": 0.163.0
   "oxc-transform": 0.154.0
