@@ -25,4 +25,4 @@ overrides:
   "oxc-parser": 0.163.0
   "@oxc-parser/binding-linux-x64-gnu": "-"
   "@oxc-parser/binding-linux-x64-musl": "-"
-  "oxc-transform": 0.154.0
+  "oxc-transform": 0.163.0
