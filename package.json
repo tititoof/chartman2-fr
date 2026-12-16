@@ -47,6 +47,7 @@
     "@nuxtjs/mdc": "^0.23.3",
     "@nuxtjs/seo": "^6.0.1",
     "@nuxtjs/sitemap": "^9.1.0",
+    "@oxc-parser/binding-wasm32-wasi": "0.163.0",
     "@pinia/nuxt": "^1.0.3",
     "@playwright/test": "1.65.2",
     "@stylistic/eslint-plugin": "^6.0.0",
