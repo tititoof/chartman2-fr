@@ -10,6 +10,8 @@ overrides:
   '@oxc-parser/binding-linux-x64-gnu': '-'
   '@oxc-parser/binding-linux-x64-musl': '-'
   oxc-transform: 0.163.0
+  '@oxc-transform/binding-linux-x64-gnu': '-'
+  '@oxc-transform/binding-linux-x64-musl': '-'
 
 importers:
 
@@ -113,6 +115,9 @@ importers:
         specifier: ^9.1.0
         version: 9.4.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.160.0)(confbox@0.3.2)(dotenv@18.0.10)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.1(21a49b6e1e7aeed30d94a632d56db080))(rolldown@1.3.4)(unplugin@3.7.0(@rollup/wasm-node@4.68.3)(esbuild@0.28.2)(rolldown@1.3.4)(vite@8.4.0(@types/node@26.6.11)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.112.2(cssnano@9.9.0(postcss@8.5.34))(esbuild@0.28.2)(lightningcss@1.33.0)(postcss@8.5.34)))(vue@3.5.46(typescript@5.9.3))(zod@4.6.7)
       '@oxc-parser/binding-wasm32-wasi':
+        specifier: 0.163.0
+        version: 0.163.0
+      '@oxc-transform/binding-wasm32-wasi':
         specifier: 0.163.0
         version: 0.163.0
       '@pinia/nuxt':
@@ -1671,25 +1676,15 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@oxc-transform/binding-linux-x64-gnu@0.163.0':
-    resolution: {integrity: sha512-iMOS0m6zAF/IEwCMP70hJ/Euc+wte2wUza3vsN3vvhkTBlITnDlNQafjl166hWOigdpRoHROmmEMDd3E+1sthg==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-
-  '@oxc-transform/binding-linux-x64-musl@0.163.0':
-    resolution: {integrity: sha512-vooFrvpvpUwRWyR4iSSiealfuTk/NerwELWLUn6CuyGIW/uz6H9j28Q8cUlNuf8oJRY9T/Zykbe2YyhRKXzdGQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
-
   '@oxc-transform/binding-openharmony-arm64@0.163.0':
     resolution: {integrity: sha512-d6z4eXmhmOlNYPT1qERatIipPB8nm8s5S4AkkVoM1zuR5MesIGvi6FP+aeqoX1e264unNX9QT09tvt/EYthJnQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     cpu: [arm64]
     os: [openharmony]
+
+  '@oxc-transform/binding-wasm32-wasi@0.163.0':
+    resolution: {integrity: sha512-8eOgAcKd2y7Ounf8E2Fqzso9WMgGzb1KzfllgzVR3/vUV55drnucYdFzBCN3MD453yJs/4cslKgrw5RCSXEQ1Q==}
+    engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
 
   '@oxc-transform/binding-win32-arm64-msvc@0.163.0':
     resolution: {integrity: sha512-S1B+KY2n5xeln4fLaW9VerhEp1w7V79lRLUMCoFCLwksO4n79gz+edjpqCsXLbxVq5/UzCWYtR6LWUtYVGwycQ==}
@@ -9556,14 +9551,14 @@ snapshots:
   '@oxc-transform/binding-linux-s390x-gnu@0.163.0':
     optional: true
 
-  '@oxc-transform/binding-linux-x64-gnu@0.163.0':
-    optional: true
-
-  '@oxc-transform/binding-linux-x64-musl@0.163.0':
-    optional: true
-
   '@oxc-transform/binding-openharmony-arm64@0.163.0':
     optional: true
+
+  '@oxc-transform/binding-wasm32-wasi@0.163.0':
+    dependencies:
+      '@emnapi/core': 2.0.0-alpha.6
+      '@emnapi/runtime': 2.0.0-alpha.6
+      '@napi-rs/wasm-runtime': 1.3.0(@emnapi/core@2.0.0-alpha.6)(@emnapi/runtime@2.0.0-alpha.6)
 
   '@oxc-transform/binding-win32-arm64-msvc@0.163.0':
     optional: true
@@ -14858,8 +14853,6 @@ snapshots:
       '@oxc-transform/binding-linux-riscv64-gnu': 0.163.0
       '@oxc-transform/binding-linux-riscv64-musl': 0.163.0
       '@oxc-transform/binding-linux-s390x-gnu': 0.163.0
-      '@oxc-transform/binding-linux-x64-gnu': 0.163.0
-      '@oxc-transform/binding-linux-x64-musl': 0.163.0
       '@oxc-transform/binding-openharmony-arm64': 0.163.0
       '@oxc-transform/binding-win32-arm64-msvc': 0.163.0
       '@oxc-transform/binding-win32-ia32-msvc': 0.163.0

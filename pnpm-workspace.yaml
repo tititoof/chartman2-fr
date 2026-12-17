@@ -16,13 +16,14 @@ overrides:
   "rollup@>=4": npm:@rollup/wasm-node@^4.64.10
   # oxc-parser et oxc-transform >= 0.160 chargent un binaire natif qui exige AVX2 :
   # « Illegal instruction » dans nuxt prepare (exit 132) sur les agents Jenkins
-  # sans AVX2 (même cause que rollup ci-dessus). Pour oxc-parser, le binaire natif
-  # est retiré : oxc bascule alors sur son binding WebAssembly, déclaré en
-  # devDependency dans package.json (oxc-parser ne le liste pas lui-même) et à garder
-  # à la même version qu'oxc-parser ici. Vérifié sur cyric (sans AVX2) :
-  # NAPI_RS_FORCE_WASI ne suffit pas, le natif est chargé et plante quand même.
-  # oxc-transform reste figé à 0.154 tant qu'il n'est pas passé en WASM.
+  # sans AVX2 (même cause que rollup ci-dessus). Le binaire natif est donc retiré :
+  # oxc bascule alors sur son binding WebAssembly, déclaré en devDependency dans
+  # package.json (oxc ne le liste pas lui-même) et à garder à la même version que
+  # oxc-parser / oxc-transform. Vérifié sur cyric (sans AVX2) : NAPI_RS_FORCE_WASI
+  # ne suffit pas, le natif est chargé et plante quand même.
   "oxc-parser": 0.163.0
   "@oxc-parser/binding-linux-x64-gnu": "-"
   "@oxc-parser/binding-linux-x64-musl": "-"
   "oxc-transform": 0.163.0
+  "@oxc-transform/binding-linux-x64-gnu": "-"
+  "@oxc-transform/binding-linux-x64-musl": "-"
