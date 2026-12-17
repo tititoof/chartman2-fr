@@ -4,7 +4,8 @@
   "rebaseWhen": "behind-base-branch",
   "packageRules": [
     { "matchUpdateTypes": ["minor", "patch"], "automerge": true },
-    { "matchPackageNames": ["playwright", "playwright-core", "@playwright/test", "oxc-parser", "oxc-transform"], "automerge": false },
+    { "matchPackageNames": ["playwright", "playwright-core", "@playwright/test"], "automerge": false },
+    { "matchPackageNames": ["oxc-parser", "oxc-transform", "@oxc-parser/binding-wasm32-wasi", "@oxc-transform/binding-wasm32-wasi"], "groupName": "oxc", "automerge": false },
     { "matchUpdateTypes": ["major"], "automerge": false }
   ]
 }
