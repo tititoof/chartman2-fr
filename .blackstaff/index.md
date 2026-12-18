@@ -16,6 +16,7 @@ workflow:
   patcher: nuxt
   roadmap: AMELIORATIONS-SERIE-DEVSECOPS.md
   memory_prefix: chartman2.fr/
+  release: { from: develop, to: main }   # hub agents release <workspace> : fusion develop → main, le CI de main crée le tag et la release
 ---
 
 # Blackstaff — chartman2.fr
