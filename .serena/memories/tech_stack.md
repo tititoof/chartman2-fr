@@ -15,5 +15,6 @@
 - Tests: Vitest 5 + `@nuxt/test-utils` (env `nuxt`, happy-dom), coverage v8/lcov, `vitest-sonar-reporter` in CI; Playwright for e2e.
 - Lint: ESLint 10 flat config through `@nuxt/eslint` (`withNuxt`), stylistic enabled; blocking `Lint` stage in Jenkins. After a dependency change, run `nuxt prepare` before lint (stale `.nuxt/eslint.config.mjs` → ERR_MODULE_NOT_FOUND).
 - Security headers + CSP (Report-Only) live in `nuxt.config.ts` `routeRules['/**']`; they answer ZAP baseline alerts — keep them when touching routeRules. New external origins (fonts, APIs, images) must be added to the CSP lists.
+- CI agents have no AVX2: rollup and `oxc-parser`/`oxc-transform` are pinned by `overrides` in `pnpm-workspace.yaml`; read `mem:chartman2.fr/avx2-native-binaries` before bumping those or other native-binary packages.
 - Dev HMR is forced to `wss` on port 443 path `hmr/` (dev runs behind a reverse proxy in Docker); a plain `localhost:3000` session has no working HMR.
 - `components` config also auto-registers `app/pages/*/components/**`, and a `pages:extend` hook drops any route whose path contains `component`.
