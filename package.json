@@ -20,6 +20,7 @@
     "@vueuse/core": "^15.0.0",
     "@vueuse/integrations": "^15.0.0",
     "better-sqlite3": "^13.2.0",
+    "d3-transition": "^3.0.2",
     "dotenv": "^18.0.0",
     "mermaid": "^12.3.0",
     "nuxt": "^4.6.4",

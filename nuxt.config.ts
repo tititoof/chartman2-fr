@@ -269,6 +269,8 @@ export default defineNuxtConfig({
     }
   ],
   experimental: {
-    cookieStore: true
+    cookieStore: true,
+    // Recharge la page dès qu'un fichier JavaScript manque (onglet ouvert pendant un déploiement), y compris hors navigation
+    emitRouteChunkError: 'automatic-immediate',
   }
 })

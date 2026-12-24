@@ -38,6 +38,9 @@ importers:
       better-sqlite3:
         specifier: ^13.2.0
         version: 13.2.0
+      d3-transition:
+        specifier: ^3.0.2
+        version: 3.0.2(d3-selection@3.0.1)
       dotenv:
         specifier: ^18.0.0
         version: 18.0.10
