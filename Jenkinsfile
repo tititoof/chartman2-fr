@@ -253,6 +253,12 @@ pipeline {
             }
         }
         stage('SonarQube Quality Gate') {
+            // Une seule analyse à la fois sur le projet SonarQube : sinon deux builds
+            // (PR et develop) peuvent envoyer des analyses datées dans le désordre,
+            // et SonarQube rejette la plus récente (« Date of analysis cannot be older… »)
+            options {
+                lock(resource: 'sonarqube-frontend-chartman2')
+            }
             steps {
                 echo 'Check quality..'
                 script {
