@@ -58,13 +58,13 @@ importers:
         version: 4.7.1(e624d80c658e7d84e6157e33ab0be5fc)
       playwright:
         specifier: ^1.65.1
-        version: 1.66.0
+        version: 1.66.1
       readline-sync:
         specifier: ^1.4.10
         version: 1.4.10
       rehype-mermaid:
         specifier: ^3.0.0
-        version: 3.0.0(playwright@1.66.0)
+        version: 3.0.0(playwright@1.66.1)
       sass:
         specifier: ^1.108.2
         version: 1.108.2
@@ -6150,11 +6150,6 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright-core@1.66.0:
-    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
-    engines: {node: '>=20'}
-    hasBin: true
-
   playwright-core@1.66.1:
     resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
     engines: {node: '>=20'}
@@ -6165,8 +6160,8 @@ packages:
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.66.0:
-    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
+  playwright@1.66.1:
+    resolution: {integrity: sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -13720,13 +13715,13 @@ snapshots:
 
   merge2@1.4.1: {}
 
-  mermaid-isomorphic@3.1.0(playwright@1.66.0):
+  mermaid-isomorphic@3.1.0(playwright@1.66.1):
     dependencies:
       '@fortawesome/fontawesome-free': 6.7.2
       katex: 0.16.47
       mermaid: 11.17.2
     optionalDependencies:
-      playwright: 1.66.0
+      playwright: 1.66.1
 
   mermaid@11.17.2:
     dependencies:
@@ -15091,17 +15086,15 @@ snapshots:
 
   playwright-core@1.65.2: {}
 
-  playwright-core@1.66.0: {}
-
   playwright-core@1.66.1: {}
 
   playwright@1.65.2:
     dependencies:
       playwright-core: 1.65.2
 
-  playwright@1.66.0:
+  playwright@1.66.1:
     dependencies:
-      playwright-core: 1.66.0
+      playwright-core: 1.66.1
 
   pluralize@8.0.0: {}
 
@@ -15248,19 +15241,19 @@ snapshots:
       space-separated-tokens: 2.0.2
       unist-util-visit: 5.2.0
 
-  rehype-mermaid@3.0.0(playwright@1.66.0):
+  rehype-mermaid@3.0.0(playwright@1.66.1):
     dependencies:
       '@types/hast': 3.0.5
       hast-util-from-html-isomorphic: 2.0.0
       hast-util-to-text: 4.0.3
-      mermaid-isomorphic: 3.1.0(playwright@1.66.0)
+      mermaid-isomorphic: 3.1.0(playwright@1.66.1)
       mini-svg-data-uri: 1.4.4
       space-separated-tokens: 2.0.2
       unified: 11.0.5
       unist-util-visit-parents: 6.1.0
       vfile: 6.0.3
     optionalDependencies:
-      playwright: 1.66.0
+      playwright: 1.66.1
 
   rehype-minify-whitespace@6.0.2:
     dependencies:
