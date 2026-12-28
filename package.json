@@ -51,7 +51,7 @@
     "@oxc-parser/binding-wasm32-wasi": "0.163.0",
     "@oxc-transform/binding-wasm32-wasi": "0.163.0",
     "@pinia/nuxt": "^1.0.3",
-    "@playwright/test": "1.65.2",
+    "@playwright/test": "1.66.1",
     "@stylistic/eslint-plugin": "^6.0.0",
     "@types/node": "^26.6.6",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
