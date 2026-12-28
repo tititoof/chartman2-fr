@@ -1,5 +1,4 @@
 allowBuilds:
-  "@parcel/watcher": true
   "@sentry/cli": true
   "@tsparticles/engine": true
   better-sqlite3: true
