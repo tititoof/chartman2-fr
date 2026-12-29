@@ -95,11 +95,6 @@ export default defineNuxtConfig({
             'python'
           ],
         },
-        rehypePlugins: {
-          'rehype-mermaid': {
-            simple: true
-          }
-        },
       },
     },
   },

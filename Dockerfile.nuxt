@@ -23,7 +23,7 @@ RUN pnpm config set store-dir $HOME/.local/share/pnpm/store/v3
 #  pnpm install --build-from-source better-sqlite3 \
 
 RUN pnpm -v \
- && echo 'allow-build=@parcel/watcher,@sentry/cli,@tsparticles/engine,better-sqlite3,esbuild,sharp,unrs-resolver' > /app/.npmrc \
+ && echo 'allow-build=@sentry/cli,@tsparticles/engine,better-sqlite3,esbuild,sharp,unrs-resolver' > /app/.npmrc \
  && pnpm install \
  && pnpm install vue
 

@@ -63,10 +63,6 @@ onMounted(async () => {
   mermaid.initialize({
     startOnLoad: false,
     theme: 'forest',
-    // Mermaid 12 defaults to the ELK layout and the "neo" look: keep the
-    // dagre/classic rendering the published diagrams were designed with.
-    layout: 'dagre',
-    look: 'classic',
     themeVariables: {
       lineColor: '#F8B229',
       secondaryColor: '#ec8d2a',
