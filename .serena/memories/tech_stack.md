@@ -3,7 +3,7 @@
 - Nuxt `^4.6` (srcDir `app/`), Vue 3.5, TypeScript, pnpm (`pnpm-lock.yaml`, `pnpm-workspace.yaml`).
 - UI: Vuetify via `vuetify-nuxt-module` (options in `vuetify.config.ts`), UnoCSS (`unocss.config.ts`), typography tokens in `app/assets/css/tokens.css` (fluid `--text-*` scale, Inter).
 - Icons: UnoCSS preset-icons with MDI, written `i-mdi:<name>` (also in article frontmatter `icon`).
-- Content: `@nuxt/content` v3 (SQLite via `better-sqlite3`), `queryCollection`, zod schema in `content.config.ts`; Mermaid through `rehype-mermaid` + `plugins/mermaid.client.js`; Shiki langs whitelisted in `nuxt.config.ts` (`content.build.markdown.highlight.langs`) — a code fence in another language is not highlighted until added there.
+- Content: `@nuxt/content` v3 (SQLite via `better-sqlite3`), `queryCollection`, zod schema in `content.config.ts`; Mermaid through the `<mermaid>` component (`app/components/content/Mermaid.vue`) + `plugins/mermaid.client.js`; Shiki langs whitelisted in `nuxt.config.ts` (`content.build.markdown.highlight.langs`) — a code fence in another language is not highlighted until added there.
 - TOC depth is 5 because articles start sections at `####`.
 - Runtime: Node 26 pinned in the Dockerfiles (not `lts`); pnpm 12 (same as CI). Server code imports from `nuxt/server` (portable to Nitro 3 / Nuxt 5); Nuxt 4 stays on Nitro 2 / h3 v1 — do not bump `h3` to v2. TypeScript capped at <6.1 by typescript-eslint; `typescript` must stay a devDependency or @nuxt/eslint-config skips TS rules.
 - State: Pinia 4 + `@pinia/nuxt` 1 (0.11 broke every SSR page under Nuxt 4.6) + `pinia-plugin-persistedstate`. Utilities: VueUse, dayjs (fr, Europe/Paris).
