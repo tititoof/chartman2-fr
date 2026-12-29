@@ -105,9 +105,9 @@ flowchart LR
   class net1,net2 networkStyle;
   classDef volumeStyle fill:#ddf,stroke:#00d,stroke-width:2px;
   class volA,volB,volC volumeStyle;
-  linkStyle 0,3 stroke:blue;
-  linkStyle 1,4,5,6,7,8,9,10,11,12,13 stroke:green;
-  linkStyle 2,14,15,16,17,18,19,20,21 stroke:red;
+  linkStyle 0,3 stroke:#2563eb,stroke-width:2px;
+  linkStyle 1,4,5,6,7,8,9,10,11,12,13 stroke:#15803d,stroke-width:2px;
+  linkStyle 2,14,15,16,17,18,19,20,21 stroke:#dc2626,stroke-width:2px;
 </mermaid>
 
 
@@ -192,8 +192,8 @@ flowchart LR
   class db,wordpress containerStyle;
   classDef volumeStyle fill:#ddf,stroke:#00d,stroke-width:2px;
   class db_data volumeStyle;
-  linkStyle 0,2,4,6,8,11 stroke:green;
-  linkStyle 1,3,5,7,9,12 stroke:red;
+  linkStyle 0,2,4,6,8,11 stroke:#15803d,stroke-width:2px;
+  linkStyle 1,3,5,7,9,12 stroke:#dc2626,stroke-width:2px;
 </mermaid>
 
 Explorons les différents services décris dans le fichier docker-compose.yml

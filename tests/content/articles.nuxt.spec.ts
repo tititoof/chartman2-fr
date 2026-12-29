@@ -1,5 +1,6 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { join, relative } from 'node:path'
+import mermaid from 'mermaid'
 import { parse } from 'yaml'
 import { categories } from '../../app/utils/categories'
 
@@ -55,6 +56,20 @@ describe('articles content', () => {
     },
   )
 
+  it('contains only valid Mermaid diagrams', async () => {
+    const diagrams = articleFiles.flatMap(file =>
+      [...readFileSync(file, 'utf8').matchAll(/^<mermaid>\n([\s\S]*?)^<\/mermaid>/gm)]
+        .map(([, code]) => ({ file: relative(process.cwd(), file), code: code! })))
+    const invalid: string[] = []
+
+    for (const { file, code } of diagrams) {
+      await mermaid.parse(code).catch((error: Error) => invalid.push(`${file}: ${error.message}`))
+    }
+
+    expect(diagrams.length).toBeGreaterThan(0)
+    expect(invalid).toEqual([])
+  })
+
   it('uses unique article IDs', () => {
     const ids = articleFiles.map((file) => {
       const source = readFileSync(file, 'utf8')
@@ -81,5 +96,14 @@ describe('articles content', () => {
 
     expect(linked.length).toBeGreaterThan(0)
     expect(linked.filter(id => !articleIds.has(id))).toEqual([])
+  })
+
+  it('links the CV and the articles to existing articles', () => {
+    const linked = [join(process.cwd(), 'app/pages/cv.vue'), ...articleFiles].flatMap(file =>
+      [...readFileSync(file, 'utf8').matchAll(/\/blog\/article\/([\w-]+)/g)]
+        .map(([, id]) => ({ file: relative(process.cwd(), file), id: id! })))
+
+    expect(linked.length).toBeGreaterThan(0)
+    expect(linked.filter(({ id }) => !articleIds.has(id))).toEqual([])
   })
 })
