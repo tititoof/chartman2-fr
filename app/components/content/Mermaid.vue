@@ -95,6 +95,15 @@ watch(open, (isOpen) => {
 .mermaid {
   display: flex;
   justify-content: center;
+  /* Drawn straight on the page background: follow the site theme */
+  --mermaid-signalColor: rgb(var(--v-theme-on-background));
+  --mermaid-signalTextColor: rgb(var(--v-theme-on-background));
+  --mermaid-actorLineColor: rgb(var(--v-theme-on-background));
+  --mermaid-actorBorder: rgb(var(--v-theme-on-background));
+}
+/* An actor's name sits under the figure, not in a dark box like a participant's */
+.mermaid .actor-man text {
+  fill: rgb(var(--v-theme-on-background));
 }
 pre:has(.mermaid) {
   overflow-x: auto;
