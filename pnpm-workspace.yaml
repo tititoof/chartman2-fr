@@ -20,9 +20,9 @@ overrides:
   # package.json (oxc ne le liste pas lui-même) et à garder à la même version que
   # oxc-parser / oxc-transform. Vérifié sur cyric (sans AVX2) : NAPI_RS_FORCE_WASI
   # ne suffit pas, le natif est chargé et plante quand même.
-  "oxc-parser": 0.163.0
+  "oxc-parser": 0.164.0
   "@oxc-parser/binding-linux-x64-gnu": "-"
   "@oxc-parser/binding-linux-x64-musl": "-"
-  "oxc-transform": 0.163.0
+  "oxc-transform": 0.164.0
   "@oxc-transform/binding-linux-x64-gnu": "-"
   "@oxc-transform/binding-linux-x64-musl": "-"
