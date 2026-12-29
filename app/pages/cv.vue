@@ -399,9 +399,9 @@ const experiences = [
 ]
 
 const projects = [
-  { title: 'DevOps self-hosted', icon: 'i-mdi:server-network', description: 'Une série de 13 articles sur une stack auto-hébergée : Docker, Traefik, CI/CD et déploiement automatisé.', href: 'https://chartman2-fr.ovh/blog/article/0-pourquoi-heberger-soi-meme-souverain' },
+  { title: 'DevOps self-hosted', icon: 'i-mdi:server-network', description: 'Une série de 13 articles sur une stack auto-hébergée : Docker, Traefik, CI/CD et déploiement automatisé.', href: 'https://chartman2-fr.ovh/blog/article/0-pourquoi-heberger-soi-meme-souverainete-numerique-self-hosted' },
   { title: 'Application To-Do full-stack', icon: 'i-mdi:application-brackets-outline', description: 'Architecture Nuxt 4 et Rails 8, API sécurisée et intégration d’agents intelligents dans un projet démonstrateur.', href: 'https://chartman2-fr.ovh/blog/article/0-to-do-list-architecture' },
-  { title: 'IA & automatisation', icon: 'i-mdi:robot-outline', description: 'Orchestration multi-modèles avec n8n, mécanismes de fallback et intégration de modèles locaux avec Ollama.', href: 'https://chartman2-fr.ovh/blog/article/3-generation-code-llm-local' },
+  { title: 'IA & automatisation', icon: 'i-mdi:robot-outline', description: 'Orchestration multi-modèles avec n8n, mécanismes de fallback et intégration de modèles locaux avec Ollama.', href: 'https://chartman2-fr.ovh/blog/article/ollama-openwebui-self-hosted' },
 ]
 
 const education = [
