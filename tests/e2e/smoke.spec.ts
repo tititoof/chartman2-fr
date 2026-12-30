@@ -52,6 +52,13 @@ test('the truncated link of the CV PDF redirects to the article', async ({ reque
   expect(response.headers().location).toBe('/blog/article/0-pourquoi-heberger-soi-meme-souverainete-numerique-self-hosted')
 })
 
+test('the broken link of the LinkedIn post redirects to the article', async ({ request }) => {
+  const response = await request.get('/blog/article/chartman2-fr.ovh', { maxRedirects: 0 })
+
+  expect(response.status()).toBe(301)
+  expect(response.headers().location).toBe('/blog/article/14-docker-demo-cicd')
+})
+
 test('the cookie banner records the consent', async ({ page, baseURL }) => {
   await page.goto('/')
   await page.waitForLoadState('networkidle')
