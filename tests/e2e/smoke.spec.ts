@@ -39,6 +39,12 @@ test('an article renders its Mermaid diagram', async ({ page }) => {
   expect(errors).toEqual([])
 })
 
+test('an unknown article returns a 404', async ({ page }) => {
+  const response = await page.goto('/blog/article/unknown-article')
+
+  expect(response?.status()).toBe(404)
+})
+
 test('the cookie banner records the consent', async ({ page, baseURL }) => {
   await page.goto('/')
   await page.waitForLoadState('networkidle')

@@ -71,10 +71,10 @@ flowchart LR
   demon -->|pull| registries
   image1 --> |push| registries
   demon --> |push| image1
-  linkStyle 0,4 stroke:blue;
-  linkStyle 1,5,6 stroke:green;
-  linkStyle 2,7,8 stroke:red;
-  linkStyle 3,9,10 stroke:orange;
+  linkStyle 0,4 stroke:#2563eb,stroke-width:2px;
+  linkStyle 1,5,6 stroke:#15803d,stroke-width:2px;
+  linkStyle 2,7,8 stroke:#dc2626,stroke-width:2px;
+  linkStyle 3,9,10 stroke:#9333ea,stroke-width:2px;
 </mermaid>
 
 #### 🆚 Docker vs Machine Virtuelle

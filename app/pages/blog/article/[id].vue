@@ -166,9 +166,14 @@
 <script setup lang="ts">
 const route = useRoute()
 
-const { data: article } = await useAsyncData('content-' + route.params.id, () => queryCollection('content')
+const { data: article, error } = await useAsyncData('content-' + route.params.id, () => queryCollection('content')
   .where('article_id', '=', route.params.id)
   .first())
+
+// A failed query is not a missing article: only an empty result is a 404
+if (!article.value && !error.value) {
+  throw createError({ statusCode: 404, statusMessage: 'Article not found', fatal: true })
+}
 
 const { applyPublishFilter, isPublished: isArticlePublished } = useArticleQuery()
 
