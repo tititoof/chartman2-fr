@@ -50,6 +50,8 @@ test('the truncated link of the CV PDF redirects to the article', async ({ reque
 
   expect(response.status()).toBe(301)
   expect(response.headers().location).toBe('/blog/article/0-pourquoi-heberger-soi-meme-souverainete-numerique-self-hosted')
+  // The target must still exist: a renamed article would turn the redirect into a 404
+  expect((await request.get(response.headers().location!)).status()).toBe(200)
 })
 
 test('the broken link of the LinkedIn post redirects to the article', async ({ request }) => {
@@ -57,6 +59,8 @@ test('the broken link of the LinkedIn post redirects to the article', async ({ r
 
   expect(response.status()).toBe(301)
   expect(response.headers().location).toBe('/blog/article/14-docker-demo-cicd')
+  // The target must still exist: a renamed article would turn the redirect into a 404
+  expect((await request.get(response.headers().location!)).status()).toBe(200)
 })
 
 test('the cookie banner records the consent', async ({ page, baseURL }) => {
