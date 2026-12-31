@@ -102,6 +102,14 @@ export default defineNuxtConfig({
   // est ignoré en Report-Only, d'où X-Frame-Options. HSTS sans includeSubDomains :
   // tous les sous-domaines de chartman2-fr.ovh ne sont pas forcément en HTTPS.
   routeRules: {
+    // Lien tronqué des CV PDF déjà envoyés
+    '/blog/article/0-pourquoi-heberger-soi-meme-souverain': {
+      redirect: { to: '/blog/article/0-pourquoi-heberger-soi-meme-souverainete-numerique-self-hosted', statusCode: 301 },
+    },
+    // Aperçu de lien cassé du post LinkedIn sur la démo CI/CD
+    '/blog/article/chartman2-fr.ovh': {
+      redirect: { to: '/blog/article/14-docker-demo-cicd', statusCode: 301 },
+    },
     '/**': {
       headers: {
         'Strict-Transport-Security': 'max-age=31536000',
